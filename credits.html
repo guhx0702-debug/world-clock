@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="robots" content="noindex">
+  <title>图片版权 · 寰时</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .credits-page {
+      position: relative;
+      z-index: 1;
+      width: var(--page);
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 40px 0 64px;
+    }
+
+    .credits-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 44px;
+      color: var(--ink-soft);
+      font-size: 13px;
+      letter-spacing: 0.03em;
+      transition: color 0.2s ease;
+    }
+
+    .credits-back:hover {
+      color: var(--amber-soft);
+    }
+
+    .credits-page h1 {
+      margin-top: 14px;
+      color: #f4f8fd;
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      line-height: 1.2;
+    }
+
+    .credits-intro {
+      max-width: 760px;
+      margin-top: 18px;
+      color: var(--ink-soft);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .credits-intro p + p {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .credit-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .credit-item {
+      padding: 20px 24px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: linear-gradient(152deg, rgba(17, 42, 69, 0.78) 0%, rgba(8, 24, 42, 0.88) 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+
+    .credit-item__head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      margin-bottom: 6px;
+    }
+
+    .credit-item h2 {
+      color: #f4f8fd;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      line-height: 1.5;
+    }
+
+    .credit-license {
+      color: var(--amber-soft);
+      font-family: var(--display);
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+
+    .credit-item p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .credit-item p strong {
+      color: var(--ink-soft);
+      font-weight: 500;
+    }
+
+    .credit-item a {
+      color: var(--ink-soft);
+      border-bottom: 1px solid rgba(255, 180, 84, 0.35);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .credit-item a:hover {
+      border-color: var(--amber-soft);
+      color: var(--amber-soft);
+    }
+
+    .credit-changes {
+      margin-top: 2px;
+      color: rgba(160, 183, 211, 0.78) !important;
+      font-size: 12px !important;
+    }
+
+    .credits-foot {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      margin-top: 34px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .credits-foot a {
+      color: var(--ink-soft);
+      border-bottom: 1px solid rgba(255, 180, 84, 0.35);
+    }
+
+    @media (max-width: 680px) {
+      .credits-page {
+        padding: 24px 0 42px;
+      }
+
+      .credits-back {
+        margin-bottom: 30px;
+      }
+
+      .credit-item {
+        padding: 17px 17px 15px;
+        border-radius: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="credits-page">
+    <a class="credits-back" href="index.html"><span aria-hidden="true">←</span> 返回看板 / Back to dashboard</a>
+
+    <p class="eyebrow">
+      <span class="eyebrow__mark" aria-hidden="true"></span>
+      PHOTO CREDITS
+      <span class="eyebrow__sep" aria-hidden="true">/</span>
+      图片版权
+    </p>
+    <h1>地标照片来源</h1>
+    <div class="credits-intro">
+      <p>站内九张城市卡片的背景使用了 Wikimedia Commons 的实拍照片。每张只取一座建筑主体，经过裁切、缩放、去色、亮度转透明与四边淡出处理；原作者与许可如下。</p>
+      <p>Every landmark background is a real photograph of one building from Wikimedia Commons, cropped, resized, desaturated, luminance-mapped to a faint light overlay, and faded at the edges. Original works remain the property of their authors.</p>
+      <p>对采用 CC BY-SA 许可的照片，本页所使用的裁切、去色版本沿用相同许可。Adapted images based on CC BY-SA sources remain available under the same license.</p>
+    </div>
+
+    <ul class="credit-list">
+      <li class="credit-item">
+        <div class="credit-item__head">
+          <h2>上海 · 东方明珠广播电视塔</h2>
+          <span class="credit-license">CC0 1.0</span>
+        </div>
+        <p><strong>作品 / Work：</strong><a href="https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower_at_night_20260418_(5).jpg" target="_blank" rel="noopener noreferrer">Oriental Pearl Tower at night 20260418 (5).jpg</a><span lang="en"> · Oriental Pearl Tower, Shanghai</span></p>
+        <p><strong>作者 / Author：</strong>DvTor8303 · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a></p>
+        <p class="credit-changes"><strong>改动 / Changes：</strong>Cropped, resized to WebP, desaturated, luminance-mapped to a faint light overlay, and faded at the edges.</p>
+      </li>
+
+      <li class="credit-item">
+        <div class="credit-item__head">
+          <h2>东京 · 东京塔</h2>
+          <span class="credit-license">CC BY-SA 3.0</span>
+        </div>
+        <p><strong>作品 / Work：</strong><a href="https://commons.wikimedia.org/wiki/File:201010-TokyoTower-illuminated.jpg" target="_blank" rel="noopener noreferrer">201010-TokyoTower-illuminated.jpg</a><span lang="en"> · Tokyo Tower, Tokyo</span></p>
+        <p><strong>作者 / Author：</strong>東京太郎 · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p>
+        <p class="credit-changes"><strong>改动 / Changes：</strong>Cropped, resized to WebP, desaturated, luminance-mapped to a faint light overlay, and faded at the edges. Adapted image shared under CC BY-SA 3.0.</p>
+      </li>
+
+      <li class="credit-item">
+        <div class="credit-item__head">
+          <h2>新加坡 · 滨海湾金沙酒店</h2>
+          <span class="credit-license">CC BY-SA 4.0</span>
+        </div>
+        <p><strong>作品 / Work：</strong><a href="https://commons.wikimedia.org/wiki/File:Hotel_Marina_Bay_Sands,_Singapur,_2023-08-16,_DD_117-119_HDR.jpg" target="_blank" rel="noopener noreferrer">Hotel Marina Bay Sands, Singapur, 2023-08-16, DD 117-119 HDR.jpg</a><span lang="en"> · Marina Bay Sands, Singapore</span></p>
+        <p><strong>作者 / Author：</strong>Diego Delso · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
+        <p class="credit-changes"><strong>改动 / Changes：</strong>Cropped, resized to WebP, desaturated, luminance-mapped to a faint light overlay, and faded at the edges. Adapted image shared under CC BY-SA 4.0.</p>
+      </li>
+
+      <li class="credit-item">
+        <div class="credit-item__head">
+          <h2>悉尼 · 悉尼歌剧院</h2>
+          <span class="credit-license">CC BY-SA 3.0</span>
+        </div>
+        <p><strong>作品 / Work：</strong><a href="https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg" target="_blank" rel="noopener noreferrer">Sydney Opera House - Dec 2008.jpg</a><span lang="en"> · Sydney Opera House, Sydney</span></p>
+        <p><strong>作者 / Author：</strong>Diliff · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p>
+        <p class="credit-changes"><strong>改动 / Changes：</strong>Cropped, resized to WebP, desaturated, luminance-mapped to a faint light overlay, and faded at the edges. Adapted image shared under CC BY-SA 3.0.</p>
+      </li>
+
+      <li class="credit-item">
+        <div class="credit-item__head">
+          <h2>迪拜 · 哈利法塔</h2>
+          <span class="credit-license">CC0 1.0</span>
+        </div>
+        <p><strong>作品 / Work：</strong><a href="https://commons.wikimedia.org/wiki/File:Long_exposure_photo_of_Burj_Khalifa_in_Dubai_at_night_by_Robert_Bock,_2016_(Unsplash).jpg" target="_blank" rel="noopener noreferrer">Long exposure photo of Burj Khalifa in Dubai at night by Robert Bock, 2016 (Unsplash).jpg</a><span lang="en"> · Burj Khalifa, Dubai</span></p>
+        <p><strong>作者 / Author：</strong>Robert Bock · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a></p>
+        <p class="credit-changes"><strong>改动 / Changes：</strong>Cropped, resized to WebP, desaturated, luminance-mapped to a faint light overlay, and faded at the edges.</p>
+      </li>
+
+      <li class="credit-item">
+        <div class="credit-item__head">
+          <h2>伦敦 · 大本钟（伊丽莎白塔）</h2>
+          <span class="credit-license">CC BY 4.0</span>
+        </div>
+        <p><strong>作品 / Work：</strong><a href="https://commons.wikimedia.org/wiki/File:Big_Ben_at_night_2026-03-31.jpg" target="_blank" rel="noopener noreferrer">Big Ben at night 2026-03-31.jpg</a><span lang="en"> · Big Ben (Elizabeth Tower), London</span></p>
+        <p><strong>作者 / Author：</strong>Andrew Bone · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
+        <p class="credit-changes"><strong>改动 / Changes：</strong>Cropped, resized to WebP, desaturated, luminance-mapped to a faint light overlay, and faded at the edges.</p>
+      </li>
+
+      <li class="credit-item">
+        <div class="credit-item__head">
+          <h2>纽约 · 帝国大厦</h2>
+          <span class="credit-license">Public domain</span>
+        </div>
+        <p><strong>作品 / Work：</strong><a href="https://commons.wikimedia.org/wiki/File:Empire_State_Building_Night_View.jpg" target="_blank" rel="noopener noreferrer">Empire State Building Night View.jpg</a><span lang="en"> · Empire State Building, New York</span></p>
+        <p><strong>作者 / Author：</strong>Mike Sinko · Public domain（公有领域）</p>
+        <p class="credit-changes"><strong>改动 / Changes：</strong>Cropped, resized to WebP, desaturated, luminance-mapped to a faint light overlay, and faded at the edges.</p>
+      </li>
+
+      <li class="credit-item">
+        <div class="credit-item__head">
+          <h2>洛杉矶 · 格里菲斯天文台</h2>
+          <span class="credit-license">CC BY-SA 4.0</span>
+        </div>
+        <p><strong>作品 / Work：</strong><a href="https://commons.wikimedia.org/wiki/File:Griffith_Observatory_-_Dusk.jpg" target="_blank" rel="noopener noreferrer">Griffith Observatory - Dusk.jpg</a><span lang="en"> · Griffith Observatory, Los Angeles</span></p>
+        <p><strong>作者 / Author：</strong>Jeremye77 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
+        <p class="credit-changes"><strong>改动 / Changes：</strong>Cropped, resized to WebP, desaturated, luminance-mapped to a faint light overlay, and faded at the edges. Adapted image shared under CC BY-SA 4.0.</p>
+      </li>
+
+      <li class="credit-item">
+        <div class="credit-item__head">
+          <h2>圣保罗 · 圣保罗艺术博物馆</h2>
+          <span class="credit-license">CC BY-SA 4.0</span>
+        </div>
+        <p><strong>作品 / Work：</strong><a href="https://commons.wikimedia.org/wiki/File:MASP-Noite.JPG" target="_blank" rel="noopener noreferrer">MASP-Noite.JPG</a><span lang="en"> · São Paulo Museum of Art (MASP)</span></p>
+        <p><strong>作者 / Author：</strong>Kaio Guedes · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
+        <p class="credit-changes"><strong>改动 / Changes：</strong>Cropped, resized to WebP, desaturated, luminance-mapped to a faint light overlay, and faded at the edges. Adapted image shared under CC BY-SA 4.0.</p>
+      </li>
+    </ul>
+
+    <div class="credits-foot">
+      <span>完整授权记录同时保存在项目的 CREDITS.md 中。</span>
+      <a href="index.html">返回世界此刻 ↑</a>
+    </div>
+  </main>
+</body>
+</html>
