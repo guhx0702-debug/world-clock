@@ -1223,6 +1223,15 @@
     showToast(t('lang.switched'));
   }
 
+  function registerServiceWorker() {
+    if (!('serviceWorker' in navigator)) return;
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch((error) => {
+        console.warn('[寰时] Service Worker 注册失败：', error);
+      });
+    });
+  }
+
   /* ------------------------------------------------------------------------
    * 8. 启动与自动刷新
    * ---------------------------------------------------------------------- */
@@ -1263,6 +1272,7 @@
       window.clearTimeout(clockTimer);
     });
 
+    registerServiceWorker();
     loadWeather();
   }
 
